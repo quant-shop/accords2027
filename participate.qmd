@@ -1,0 +1,32 @@
+---
+title: "Participate"
+subtitle: "Contribute to conversations about open research and collaborative infrastructure"
+---
+
+We welcome short presentations, longer working groups, and posters by researchers, educators, students, institutional representatives, technologists, and community partners interested in advancing collaborative approaches to open research and data infrastructure. The meeting is intended to support exchange across disciplines, institutions, and professional communities. 
+
+## Who should participate?
+
+The meeting is relevant to individuals and organizations working in or alongside:
+
+- Research data management and stewardship.
+- Open-source software development.
+- Research computing and cyberinfrastructure.
+- Higher education and institutional research.
+- Community-engaged research.
+- Data science and computational social science.
+- Digital scholarship and research libraries.
+- Research administration and infrastructure development.
+- Education and workforce development.
+
+## Opportunities for engagement
+
+Participants will have opportunities to engage with questions concerning the development, accessibility, governance, and sustainability of collaborative research systems.
+
+Potential areas of contribution include sharing research and infrastructure projects, discussing institutional approaches, demonstrating tools and resources, and identifying opportunities for collaboration.
+
+## Registration and participation information
+
+Registration details, participation opportunities, and any submission requirements will be announced as they are confirmed.
+
+Please check this page for updates.

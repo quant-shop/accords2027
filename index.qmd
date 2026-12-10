@@ -1,0 +1,46 @@
+---
+title: "ACCORDS"
+subtitle: "Advancing Community Collaborations in Open Research and Data Systems"
+page-layout: full
+---
+
+
+::: {.hero-section}
+
+::: {.hero-content}
+
+<span class="eyebrow">HOWARD UNIVERSITY · WASHINGTON, DC</span>
+
+# Building and sustaining community-relevant data and open-source infrastructures
+
+The **2027 Advancing Community Collaborations in Open Research and Data Systems (ACCORDS) Meeting** brings together researchers, educators, institutional leaders, technologists, and community partners to consider how collaborative research infrastructures can advance knowledge, expand participation, and support community-relevant work.
+
+::: {.hero-meta}
+<div>
+  <span class="meta-label">DATES</span>
+  <strong>April 22–23, 2027</strong>
+</div>
+<div>
+  <span class="meta-label">LOCATION</span>
+  <strong>Howard University</strong>
+  <span>Washington, DC</span>
+</div>
+:::
+
+[Explore the Meeting](about.qmd){.hero-button}
+
+:::
+
+:::
+
+
+<div class="closing-section">
+
+### April 22–23, 2027
+
+**Interdisciplinary Research Building**  
+Howard University  
+2201 Georgia Ave NW  
+Washington, DC 20059
+
+</div>

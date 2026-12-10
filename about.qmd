@@ -1,0 +1,47 @@
+---
+title: ""
+subtitle: ""
+---
+
+# About the meeting
+
+The Advancing Community Collaborations in Open Research and Data Systems (ACCORDS) Meeting convenes individuals and organizations interested in building, sustaining, and expanding community-relevant research infrastructures. The 2027 meeting will take place April 22–23 at Howard University in Washington, DC. It will provide an opportunity to consider the relationships between open research, data systems, institutional collaboration, and community engagement. 
+
+*Selected participants will be invited to a pre-program on Wednesday April 21 sponsored by CURIOSS.
+
+## Why ACCORDS?
+
+Research increasingly depends on complex infrastructures that connect data, computational resources, software, institutions, and people. These infrastructures shape what questions can be investigated, who can participate in research, what resources are available, and how knowledge circulates.
+
+Despite the growing importance of these systems, access to research infrastructure and opportunities to contribute to its development remain uneven. Institutional resources, technical capacity, data governance arrangements, and organizational partnerships influence the possibilities for meaningful participation.
+
+Addressing these challenges requires more than developing new technologies. It requires sustained collaboration across institutional and disciplinary boundaries, attention to the needs of research communities, and commitments to developing infrastructures that can be shared and maintained over time.
+
+ACCORDS provides a space to examine these issues and explore approaches to building more collaborative and accessible research environments.
+
+## A collaborative approach to research infrastructure
+
+The meeting is grounded in the understanding that research infrastructure is both technical and social. Open-source software, data repositories, computational environments, and interoperable systems are important components of research infrastructure. Equally important are the relationships, institutional commitments, governance practices, and shared expertise that enable these resources to be developed and sustained. ACCORDS encourages conversations that connect these dimensions and consider how collaborative infrastructures can support research, education, and community-engaged knowledge production.
+
+## Areas of interest
+
+The meeting welcomes conversations and perspectives related to:
+
+- Open-source research tools and software ecosystems.
+- Data access, management, governance, and stewardship.
+- Interoperability and shared data infrastructures.
+- Institutional research capacity and collaboration.
+- Community-engaged and community-relevant research.
+- Research computing and shared computational resources.
+- Education, training, and participation in open research.
+- Sustainable models for collaborative infrastructure development.
+
+These areas are intended to describe the breadth of conversations relevant to the meeting, rather than establish an exhaustive or finalized program.
+
+## Meeting information
+
+**Dates:** April 22–23, 2027
+
+**Location:** Interdisciplinary Research Building, Howard University
+
+**Address:** 2201 Georgia Ave NW, Washington, DC 20059
