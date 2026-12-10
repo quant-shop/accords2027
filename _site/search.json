@@ -1,5 +1,33 @@
 [
   {
+    "objectID": "program.html",
+    "href": "program.html",
+    "title": "Meeting program",
+    "section": "",
+    "text": "ACCORDS 2027 invites teams to explore the development and sustainability of community-relevant data and open-source research infrastructures. Across three days, the meeting will create opportunities for presentations, discussion, collaboration, and the exchange of ideas.\n\n\nThe first day is by invite. Participants will work with selected partners around the meeting’s central purpose and establish a foundation for the meeting’s conversations about collaborative research ideas.\nDetailed schedule forthcoming.\n\n\n\n\n\nParticipants and teams will work in groups around a set of structured interactive activities.\n\n\n\nThe second day will provide opportunities to examine research systems, institutional partnerships, data resources, and open-source approaches to collaborative knowledge production.\n\n\n\n\n\n\nThe final day will provide space to reflect on the meeting’s conversations, consider opportunities for continued collaboration, and identify directions for future work."
+  },
+  {
+    "objectID": "program.html#wednesday-april-21-2027-invite-only",
+    "href": "program.html#wednesday-april-21-2027-invite-only",
+    "title": "Meeting program",
+    "section": "",
+    "text": "The first day is by invite. Participants will work with selected partners around the meeting’s central purpose and establish a foundation for the meeting’s conversations about collaborative research ideas.\nDetailed schedule forthcoming."
+  },
+  {
+    "objectID": "program.html#thursday-april-22-2027",
+    "href": "program.html#thursday-april-22-2027",
+    "title": "Meeting program",
+    "section": "",
+    "text": "Participants and teams will work in groups around a set of structured interactive activities.\n\n\n\nThe second day will provide opportunities to examine research systems, institutional partnerships, data resources, and open-source approaches to collaborative knowledge production."
+  },
+  {
+    "objectID": "program.html#friday-april-23-2027",
+    "href": "program.html#friday-april-23-2027",
+    "title": "Meeting program",
+    "section": "",
+    "text": "The final day will provide space to reflect on the meeting’s conversations, consider opportunities for continued collaboration, and identify directions for future work."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "ACCORDS",
@@ -7,123 +35,32 @@
     "text": "HOWARD UNIVERSITY · WASHINGTON, DC\n\nBuilding and sustaining community-relevant data and open-source infrastructures\nThe 2027 Advancing Community Collaborations in Open Research and Data Systems (ACCORDS) Meeting brings together researchers, educators, institutional leaders, technologists, and community partners to consider how collaborative research infrastructures can advance knowledge, expand participation, and support community-relevant work.\n\n\nDATES April 22–23, 2027\n\n\nLOCATION Howard University Washington, DC\n\n\nExplore the Meeting\n\n\n\n\nApril 22–23, 2027\nInterdisciplinary Research Building\nHoward University\n2201 Georgia Ave NW\nWashington, DC 20059"
   },
   {
-    "objectID": "index.html#research-infrastructure-as-a-collaborative-endeavor",
-    "href": "index.html#research-infrastructure-as-a-collaborative-endeavor",
-    "title": "ACCORDS 2027",
-    "section": "Research infrastructure as a collaborative endeavor",
-    "text": "Research infrastructure as a collaborative endeavor\nOpen research and data systems are increasingly important to how knowledge is produced, shared, interpreted, and applied. Yet the development of these systems raises important questions about access, institutional capacity, governance, sustainability, and the relationships between research organizations and the communities they serve.\nACCORDS 2027 creates space for conversations about the infrastructures that make collaborative research possible. This includes the development of open-source tools, shared data resources, interoperable systems, and institutional partnerships that support meaningful participation in research.\nThe meeting foregrounds the importance of building infrastructures that are not only technically capable, but also responsive to the needs, priorities, and intellectual contributions of diverse communities."
-  },
-  {
-    "objectID": "index.html#meeting-themes",
-    "href": "index.html#meeting-themes",
-    "title": "ACCORDS 2027",
-    "section": "Meeting themes",
-    "text": "Meeting themes\n\n\n01 ### Open research infrastructures Developing and sustaining open-source tools, platforms, and systems that support collaborative research.\n\n\n02 ### Data access and stewardship Considering how data can be responsibly accessed, managed, shared, and maintained across institutions and communities.\n\n\n03 ### Community collaboration Building relationships and partnerships that connect research infrastructure to community priorities and knowledge.\n\n\n04 ### Institutional capacity Exploring the resources, networks, and organizational commitments needed to support sustainable research ecosystems."
-  },
-  {
-    "objectID": "index.html#join-the-conversation",
-    "href": "index.html#join-the-conversation",
-    "title": "ACCORDS 2027",
-    "section": "Join the conversation",
-    "text": "Join the conversation\nACCORDS 2027 is an opportunity to exchange ideas, develop relationships, and consider new possibilities for collaborative research and open infrastructure.\nProgram, participation, and registration information will be announced as meeting details are finalized.\n\nApril 21–23, 2027\nInterdisciplinary Research Building\nHoward University\n2201 Georgia Ave NW\nWashington, DC 20059"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About the meeting",
+    "objectID": "venue.html",
+    "href": "venue.html",
+    "title": "Venue & Travel",
     "section": "",
-    "text": "The Advancing Community Collaborations in Open Research and Data Systems (ACCORDS) Meeting convenes individuals and organizations interested in building, sustaining, and expanding community-relevant research infrastructures. The 2027 meeting will take place April 22–23 at Howard University in Washington, DC. It will provide an opportunity to consider the relationships between open research, data systems, institutional collaboration, and community engagement.\n*Selected participants will be invited to a pre-program on Wednesday April 21 sponsored by CURIOSS.\n\n\nResearch increasingly depends on complex infrastructures that connect data, computational resources, software, institutions, and people. These infrastructures shape what questions can be investigated, who can participate in research, what resources are available, and how knowledge circulates.\nDespite the growing importance of these systems, access to research infrastructure and opportunities to contribute to its development remain uneven. Institutional resources, technical capacity, data governance arrangements, and organizational partnerships influence the possibilities for meaningful participation.\nAddressing these challenges requires more than developing new technologies. It requires sustained collaboration across institutional and disciplinary boundaries, attention to the needs of research communities, and commitments to developing infrastructures that can be shared and maintained over time.\nACCORDS provides a space to examine these issues and explore approaches to building more collaborative and accessible research environments.\n\n\n\nThe meeting is grounded in the understanding that research infrastructure is both technical and social. Open-source software, data repositories, computational environments, and interoperable systems are important components of research infrastructure. Equally important are the relationships, institutional commitments, governance practices, and shared expertise that enable these resources to be developed and sustained. ACCORDS encourages conversations that connect these dimensions and consider how collaborative infrastructures can support research, education, and community-engaged knowledge production.\n\n\n\nThe meeting welcomes conversations and perspectives related to:\n\nOpen-source research tools and software ecosystems.\nData access, management, governance, and stewardship.\nInteroperability and shared data infrastructures.\nInstitutional research capacity and collaboration.\nCommunity-engaged and community-relevant research.\nResearch computing and shared computational resources.\nEducation, training, and participation in open research.\nSustainable models for collaborative infrastructure development.\n\nThese areas are intended to describe the breadth of conversations relevant to the meeting, rather than establish an exhaustive or finalized program.\n\n\n\nDates: April 22–23, 2027\nLocation: Interdisciplinary Research Building, Howard University\nAddress: 2201 Georgia Ave NW, Washington, DC 20059"
+    "text": "Interdisciplinary Research Building (IRB)\nHoward University\n2201 Georgia Ave NW\nWashington, DC 20059"
   },
   {
-    "objectID": "about.html#why-accords",
-    "href": "about.html#why-accords",
-    "title": "About the meeting",
+    "objectID": "venue.html#meeting-venue",
+    "href": "venue.html#meeting-venue",
+    "title": "Venue & Travel",
     "section": "",
-    "text": "Research increasingly depends on complex infrastructures that connect data, computational resources, software, institutions, and people. These infrastructures shape what questions can be investigated, who can participate in research, what resources are available, and how knowledge circulates.\nDespite the growing importance of these systems, access to research infrastructure and opportunities to contribute to its development remain uneven. Institutional resources, technical capacity, data governance arrangements, and organizational partnerships influence the possibilities for meaningful participation.\nAddressing these challenges requires more than developing new technologies. It requires sustained collaboration across institutional and disciplinary boundaries, attention to the needs of research communities, and commitments to developing infrastructures that can be shared and maintained over time.\nACCORDS provides a space to examine these issues and explore approaches to building more collaborative and accessible research environments."
+    "text": "Interdisciplinary Research Building (IRB)\nHoward University\n2201 Georgia Ave NW\nWashington, DC 20059"
   },
   {
-    "objectID": "about.html#a-collaborative-approach-to-research-infrastructure",
-    "href": "about.html#a-collaborative-approach-to-research-infrastructure",
-    "title": "About the meeting",
-    "section": "",
-    "text": "The meeting is grounded in the understanding that research infrastructure is both technical and social. Open-source software, data repositories, computational environments, and interoperable systems are important components of research infrastructure. Equally important are the relationships, institutional commitments, governance practices, and shared expertise that enable these resources to be developed and sustained. ACCORDS encourages conversations that connect these dimensions and consider how collaborative infrastructures can support research, education, and community-engaged knowledge production."
+    "objectID": "venue.html#travel-and-accommodations",
+    "href": "venue.html#travel-and-accommodations",
+    "title": "Venue & Travel",
+    "section": "Travel and accommodations",
+    "text": "Travel and accommodations\nGraduate students and community members may apply for travel funding and lodging. Limited partial support for travel to Howard University is available for particpants in need. Funding will cover 2-3 nights in the selected conference hotel and roundtrip airfare to the Washington-Regan International Airport (DCA)."
   },
   {
-    "objectID": "about.html#areas-of-interest",
-    "href": "about.html#areas-of-interest",
-    "title": "About the meeting",
-    "section": "",
-    "text": "The meeting welcomes conversations and perspectives related to:\n\nOpen-source research tools and software ecosystems.\nData access, management, governance, and stewardship.\nInteroperability and shared data infrastructures.\nInstitutional research capacity and collaboration.\nCommunity-engaged and community-relevant research.\nResearch computing and shared computational resources.\nEducation, training, and participation in open research.\nSustainable models for collaborative infrastructure development.\n\nThese areas are intended to describe the breadth of conversations relevant to the meeting, rather than establish an exhaustive or finalized program."
-  },
-  {
-    "objectID": "about.html#meeting-information",
-    "href": "about.html#meeting-information",
-    "title": "About the meeting",
-    "section": "",
-    "text": "Dates: April 22–23, 2027\nLocation: Interdisciplinary Research Building, Howard University\nAddress: 2201 Georgia Ave NW, Washington, DC 20059"
-  },
-  {
-    "objectID": "program.html",
-    "href": "program.html",
-    "title": "Meeting program",
-    "section": "",
-    "text": "ACCORDS 2027 invites teams to explore the development and sustainability of community-relevant data and open-source research infrastructures. Across three days, the meeting will create opportunities for presentations, discussion, collaboration, and the exchange of ideas.\n\n\nThe first day is by invite. Participants will work with selected partners around the meeting’s central purpose and establish a foundation for the meeting’s conversations about collaborative research ideas.\nDetailed schedule forthcoming.\n\n\n\n\n\nParticipants and teams will work in groups around a set of structured interactive activities.\n\n\n\nThe second day will provide opportunities to examine research systems, institutional partnerships, data resources, and open-source approaches to collaborative knowledge production.\nDetailed schedule forthcoming.\n\n\n\n\n\n\nThe final day will provide space to reflect on the meeting’s conversations, consider opportunities for continued collaboration, and identify directions for future work.\nDetailed schedule forthcoming.\n\n\n\n\nAdditional information about sessions, presenters, and meeting activities will be added as it becomes available."
-  },
-  {
-    "objectID": "program.html#wednesday-april-21-2027",
-    "href": "program.html#wednesday-april-21-2027",
-    "title": "Program",
-    "section": "",
-    "text": "The first day will introduce the meeting’s central purpose and establish a foundation for conversations about collaborative research infrastructure.\nDetailed schedule forthcoming."
-  },
-  {
-    "objectID": "program.html#thursday-april-22-2027",
-    "href": "program.html#thursday-april-22-2027",
-    "title": "Meeting program",
-    "section": "",
-    "text": "Participants and teams will work in groups around a set of structured interactive activities.\n\n\n\nThe second day will provide opportunities to examine research systems, institutional partnerships, data resources, and open-source approaches to collaborative knowledge production.\nDetailed schedule forthcoming."
-  },
-  {
-    "objectID": "program.html#friday-april-23-2027",
-    "href": "program.html#friday-april-23-2027",
-    "title": "Meeting program",
-    "section": "",
-    "text": "The final day will provide space to reflect on the meeting’s conversations, consider opportunities for continued collaboration, and identify directions for future work.\nDetailed schedule forthcoming."
-  },
-  {
-    "objectID": "program.html#program-announcements",
-    "href": "program.html#program-announcements",
-    "title": "Meeting program",
-    "section": "",
-    "text": "Additional information about sessions, presenters, and meeting activities will be added as it becomes available."
-  },
-  {
-    "objectID": "participate.html",
-    "href": "participate.html",
-    "title": "Participate",
-    "section": "",
-    "text": "We welcome short presentations, longer working groups, and posters by researchers, educators, students, institutional representatives, technologists, and community partners interested in advancing collaborative approaches to open research and data infrastructure. The meeting is intended to support exchange across disciplines, institutions, and professional communities."
-  },
-  {
-    "objectID": "participate.html#who-should-participate",
-    "href": "participate.html#who-should-participate",
-    "title": "Participate",
-    "section": "Who should participate?",
-    "text": "Who should participate?\nThe meeting is relevant to individuals and organizations working in or alongside:\n\nResearch data management and stewardship.\nOpen-source software development.\nResearch computing and cyberinfrastructure.\nHigher education and institutional research.\nCommunity-engaged research.\nData science and computational social science.\nDigital scholarship and research libraries.\nResearch administration and infrastructure development.\nEducation and workforce development."
-  },
-  {
-    "objectID": "participate.html#opportunities-for-engagement",
-    "href": "participate.html#opportunities-for-engagement",
-    "title": "Participate",
-    "section": "Opportunities for engagement",
-    "text": "Opportunities for engagement\nParticipants will have opportunities to engage with questions concerning the development, accessibility, governance, and sustainability of collaborative research systems.\nPotential areas of contribution include sharing research and infrastructure projects, discussing institutional approaches, demonstrating tools and resources, and identifying opportunities for collaboration."
-  },
-  {
-    "objectID": "participate.html#registration-and-participation-information",
-    "href": "participate.html#registration-and-participation-information",
-    "title": "Participate",
-    "section": "Registration and participation information",
-    "text": "Registration and participation information\nRegistration details, participation opportunities, and any submission requirements will be announced as they are confirmed.\nPlease check this page for updates."
+    "objectID": "venue.html#getting-to-howard-university",
+    "href": "venue.html#getting-to-howard-university",
+    "title": "Venue & Travel",
+    "section": "Getting to Howard University",
+    "text": "Getting to Howard University\nHoward University is located in Washington, DC. Participants should consult current transportation information when planning their visit.\n\nHoward University\nHoward University Campus Map\nWashington Metropolitan Area Transit Authority\nGoogle Maps directions"
   },
   {
     "objectID": "community.html",
@@ -161,36 +98,15 @@
     "text": "Additional information about community activities, participating organizations, and opportunities for continued engagement will be shared as the meeting develops."
   },
   {
-    "objectID": "venue.html",
-    "href": "venue.html",
-    "title": "Venue & Travel",
-    "section": "",
-    "text": "Interdisciplinary Research Building (IRB)\nHoward University\n2201 Georgia Ave NW\nWashington, DC 20059"
-  },
-  {
-    "objectID": "venue.html#meeting-venue",
-    "href": "venue.html#meeting-venue",
-    "title": "Venue & Travel",
-    "section": "",
-    "text": "Interdisciplinary Research Building (IRB)\nHoward University\n2201 Georgia Ave NW\nWashington, DC 20059"
-  },
-  {
-    "objectID": "venue.html#getting-to-howard-university",
-    "href": "venue.html#getting-to-howard-university",
-    "title": "Venue & Travel",
-    "section": "Getting to Howard University",
-    "text": "Getting to Howard University\nHoward University is located in Washington, DC. Participants should consult current transportation information when planning their visit.\n\nHoward University\nHoward University Campus Map\nWashington Metropolitan Area Transit Authority\nGoogle Maps directions"
-  },
-  {
-    "objectID": "venue.html#travel-and-accommodations",
-    "href": "venue.html#travel-and-accommodations",
-    "title": "Venue & Travel",
-    "section": "Travel and accommodations",
-    "text": "Travel and accommodations\nGraduate students and community members may apply for travel funding and lodging. Limited partial support for travel to Howard University is available for particpants in need. Funding will cover 2-3 nights in the selected conference hotel and roundtrip airfare to the Washington-Regan International Airport (DCA)."
-  },
-  {
     "objectID": "organizers.html",
     "href": "organizers.html",
+    "title": "Organizers",
+    "section": "",
+    "text": "National Science Foundation\nAlfred P. Sloan Foundation\nCenter for Applied Data Science and Analytics Office of the Provost Howard University\nThe Digital Research Lab Howard University School of Education\nCommunity for University and Research Institution Open Source Program Offices (CURIOSS)\nGotham Data Lab\nThe Carpentries\nMorehouse College\nQuantitative Histories Workshop"
+  },
+  {
+    "objectID": "organizers.html#funders-and-partners",
+    "href": "organizers.html#funders-and-partners",
     "title": "Organizers",
     "section": "",
     "text": "National Science Foundation\nAlfred P. Sloan Foundation\nCenter for Applied Data Science and Analytics Office of the Provost Howard University\nThe Digital Research Lab Howard University School of Education\nCommunity for University and Research Institution Open Source Program Offices (CURIOSS)\nGotham Data Lab\nThe Carpentries\nMorehouse College\nQuantitative Histories Workshop"
@@ -203,11 +119,11 @@
     "text": "Organizing team\nNathan Alexander\nTalitha Washington\nWai Lim Ku\nBasheer Qolomany\nTeon Brooks\nPamela Clarke"
   },
   {
-    "objectID": "organizers.html#institutional-support",
-    "href": "organizers.html#institutional-support",
+    "objectID": "organizers.html#howard-university",
+    "href": "organizers.html#howard-university",
     "title": "Organizers",
-    "section": "Institutional support",
-    "text": "Institutional support\nHoward University\nInterdisciplinary Research Building\n2201 Georgia Ave NW\nWashington, DC 20059\nAdditional information about institutional partners and supporting organizations will be published as arrangements are finalized."
+    "section": "Howard University",
+    "text": "Howard University\nInterdisciplinary Research Building\n2201 Georgia Ave NW\nWashington, DC 20059"
   },
   {
     "objectID": "organizers.html#contact",
@@ -217,31 +133,66 @@
     "text": "Contact\nFor inquiries, please contact accords@howard.edu."
   },
   {
-    "objectID": "index.html#join-the-meeting",
-    "href": "index.html#join-the-meeting",
-    "title": "ACCORDS",
-    "section": "Join the meeting",
-    "text": "Join the meeting\nACCORDS 2027 is an opportunity to exchange ideas, develop relationships, and consider new possibilities for collaborative research and community-oriented open infrastructures. Program, participation, and registration information can be found on the About tab.\n\nApril 22–23, 2027\nInterdisciplinary Research Building\nHoward University\n2201 Georgia Ave NW\nWashington, DC 20059"
-  },
-  {
-    "objectID": "program.html#wednesday-april-21-2027-invite-only",
-    "href": "program.html#wednesday-april-21-2027-invite-only",
-    "title": "Meeting program",
+    "objectID": "participate.html",
+    "href": "participate.html",
+    "title": "Participate",
     "section": "",
-    "text": "The first day is by invite. Participants will work with selected partners around the meeting’s central purpose and establish a foundation for the meeting’s conversations about collaborative research ideas.\nDetailed schedule forthcoming."
+    "text": "We welcome short presentations, longer working groups, and posters by researchers, educators, students, institutional representatives, technologists, and community partners interested in advancing collaborative approaches to open research and data infrastructure. The meeting is intended to support exchange across disciplines, institutions, and professional communities."
   },
   {
-    "objectID": "organizers.html#funders-and-partners",
-    "href": "organizers.html#funders-and-partners",
-    "title": "Organizers",
+    "objectID": "participate.html#who-should-participate",
+    "href": "participate.html#who-should-participate",
+    "title": "Participate",
+    "section": "Who should participate?",
+    "text": "Who should participate?\nThe meeting is relevant to individuals and organizations working in or alongside:\n\nResearch data management and stewardship.\nOpen-source software development.\nResearch computing and cyberinfrastructure.\nHigher education and institutional research.\nCommunity-engaged research.\nData science and computational social science.\nDigital scholarship and research libraries.\nResearch administration and infrastructure development.\nEducation and workforce development."
+  },
+  {
+    "objectID": "participate.html#opportunities-for-engagement",
+    "href": "participate.html#opportunities-for-engagement",
+    "title": "Participate",
+    "section": "Opportunities for engagement",
+    "text": "Opportunities for engagement\nParticipants will have opportunities to engage with questions concerning the development, accessibility, governance, and sustainability of collaborative research systems.\nPotential areas of contribution include sharing research and infrastructure projects, discussing institutional approaches, demonstrating tools and resources, and identifying opportunities for collaboration."
+  },
+  {
+    "objectID": "participate.html#registration-and-participation-information",
+    "href": "participate.html#registration-and-participation-information",
+    "title": "Participate",
+    "section": "Registration and participation information",
+    "text": "Registration and participation information\nRegistration details, participation opportunities, and any submission requirements will be announced as they are confirmed.\nPlease check this page for updates."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About the meeting",
     "section": "",
-    "text": "National Science Foundation\nAlfred P. Sloan Foundation\nCenter for Applied Data Science and Analytics Office of the Provost Howard University\nThe Digital Research Lab Howard University School of Education\nCommunity for University and Research Institution Open Source Program Offices (CURIOSS)\nGotham Data Lab\nThe Carpentries\nMorehouse College\nQuantitative Histories Workshop"
+    "text": "The Advancing Community Collaborations in Open Research and Data Systems (ACCORDS) Meeting convenes individuals and organizations interested in building, sustaining, and expanding community-relevant research infrastructures. The 2027 meeting will take place April 22–23 at Howard University in Washington, DC. It will provide an opportunity to consider the relationships between open research, data systems, institutional collaboration, and community engagement.\n*Selected participants will be invited to a pre-program on Wednesday April 21 sponsored by CURIOSS.\n\n\nResearch increasingly depends on complex infrastructures that connect data, computational resources, software, institutions, and people. These infrastructures shape what questions can be investigated, who can participate in research, what resources are available, and how knowledge circulates.\nDespite the growing importance of these systems, access to research infrastructure and opportunities to contribute to its development remain uneven. Institutional resources, technical capacity, data governance arrangements, and organizational partnerships influence the possibilities for meaningful participation.\nAddressing these challenges requires more than developing new technologies. It requires sustained collaboration across institutional and disciplinary boundaries, attention to the needs of research communities, and commitments to developing infrastructures that can be shared and maintained over time.\nACCORDS provides a space to examine these issues and explore approaches to building more collaborative and accessible research environments.\n\n\n\nThe meeting is grounded in the understanding that research infrastructure is both technical and social. Open-source software, data repositories, computational environments, and interoperable systems are important components of research infrastructure. Equally important are the relationships, institutional commitments, governance practices, and shared expertise that enable these resources to be developed and sustained. ACCORDS encourages conversations that connect these dimensions and consider how collaborative infrastructures can support research, education, and community-engaged knowledge production.\n\n\n\nThe meeting welcomes conversations and perspectives related to:\n\nOpen-source research tools and software ecosystems.\nData access, management, governance, and stewardship.\nInteroperability and shared data infrastructures.\nInstitutional research capacity and collaboration.\nCommunity-engaged and community-relevant research.\nResearch computing and shared computational resources.\nEducation, training, and participation in open research.\nSustainable models for collaborative infrastructure development.\n\nThese areas are intended to describe the breadth of conversations relevant to the meeting, rather than establish an exhaustive or finalized program.\n\n\n\nDates: April 22–23, 2027\nLocation: Interdisciplinary Research Building, Howard University\nAddress: 2201 Georgia Ave NW, Washington, DC 20059"
   },
   {
-    "objectID": "organizers.html#howard-university",
-    "href": "organizers.html#howard-university",
-    "title": "Organizers",
-    "section": "Howard University",
-    "text": "Howard University\nInterdisciplinary Research Building\n2201 Georgia Ave NW\nWashington, DC 20059"
+    "objectID": "about.html#why-accords",
+    "href": "about.html#why-accords",
+    "title": "About the meeting",
+    "section": "",
+    "text": "Research increasingly depends on complex infrastructures that connect data, computational resources, software, institutions, and people. These infrastructures shape what questions can be investigated, who can participate in research, what resources are available, and how knowledge circulates.\nDespite the growing importance of these systems, access to research infrastructure and opportunities to contribute to its development remain uneven. Institutional resources, technical capacity, data governance arrangements, and organizational partnerships influence the possibilities for meaningful participation.\nAddressing these challenges requires more than developing new technologies. It requires sustained collaboration across institutional and disciplinary boundaries, attention to the needs of research communities, and commitments to developing infrastructures that can be shared and maintained over time.\nACCORDS provides a space to examine these issues and explore approaches to building more collaborative and accessible research environments."
+  },
+  {
+    "objectID": "about.html#a-collaborative-approach-to-research-infrastructure",
+    "href": "about.html#a-collaborative-approach-to-research-infrastructure",
+    "title": "About the meeting",
+    "section": "",
+    "text": "The meeting is grounded in the understanding that research infrastructure is both technical and social. Open-source software, data repositories, computational environments, and interoperable systems are important components of research infrastructure. Equally important are the relationships, institutional commitments, governance practices, and shared expertise that enable these resources to be developed and sustained. ACCORDS encourages conversations that connect these dimensions and consider how collaborative infrastructures can support research, education, and community-engaged knowledge production."
+  },
+  {
+    "objectID": "about.html#areas-of-interest",
+    "href": "about.html#areas-of-interest",
+    "title": "About the meeting",
+    "section": "",
+    "text": "The meeting welcomes conversations and perspectives related to:\n\nOpen-source research tools and software ecosystems.\nData access, management, governance, and stewardship.\nInteroperability and shared data infrastructures.\nInstitutional research capacity and collaboration.\nCommunity-engaged and community-relevant research.\nResearch computing and shared computational resources.\nEducation, training, and participation in open research.\nSustainable models for collaborative infrastructure development.\n\nThese areas are intended to describe the breadth of conversations relevant to the meeting, rather than establish an exhaustive or finalized program."
+  },
+  {
+    "objectID": "about.html#meeting-information",
+    "href": "about.html#meeting-information",
+    "title": "About the meeting",
+    "section": "",
+    "text": "Dates: April 22–23, 2027\nLocation: Interdisciplinary Research Building, Howard University\nAddress: 2201 Georgia Ave NW, Washington, DC 20059"
   }
 ]

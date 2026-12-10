@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>/program.html</loc>
+    <lastmod>2026-12-10T18:24:57.814Z</lastmod>
+  </url>
+  <url>
     <loc>/index.html</loc>
     <lastmod>2026-12-10T18:49:21.152Z</lastmod>
-  </url>
-  <url>
-    <loc>/about.html</loc>
-    <lastmod>2026-12-10T18:27:47.663Z</lastmod>
-  </url>
-  <url>
-    <loc>/program.html</loc>
-    <lastmod>2026-12-10T18:24:14.797Z</lastmod>
-  </url>
-  <url>
-    <loc>/participate.html</loc>
-    <lastmod>2026-12-10T18:30:15.577Z</lastmod>
-  </url>
-  <url>
-    <loc>/community.html</loc>
-    <lastmod>2026-12-10T17:55:31.996Z</lastmod>
   </url>
   <url>
     <loc>/venue.html</loc>
     <lastmod>2026-12-10T18:51:56.422Z</lastmod>
   </url>
   <url>
+    <loc>/community.html</loc>
+    <lastmod>2026-12-10T17:55:31.996Z</lastmod>
+  </url>
+  <url>
     <loc>/organizers.html</loc>
     <lastmod>2026-12-10T18:58:41.340Z</lastmod>
+  </url>
+  <url>
+    <loc>/participate.html</loc>
+    <lastmod>2026-12-10T18:30:15.577Z</lastmod>
+  </url>
+  <url>
+    <loc>/about.html</loc>
+    <lastmod>2026-12-10T18:27:47.663Z</lastmod>
   </url>
 </urlset>
