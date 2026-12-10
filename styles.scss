@@ -188,26 +188,34 @@ a:hover {
 
 /* Rounded call-to-action */
 
-.hero-button {
-  display: inline-flex;
+
+a.hero-button,
+a.hero-button:link,
+a.hero-button:visited {
+  display: inline-flex !important;
   align-items: center;
   justify-content: center;
+  width: fit-content;
   margin-top: 1.5rem;
-  padding: 0.8rem 1.5rem;
+  padding: 0.85rem 1.6rem;
   border: 0;
   border-radius: 100px;
-  background: var(--midnight);
-  color: var(--white) !important;
+  background-color: #003A63 !important;
+  color: #FFFFFF !important;
   font-weight: 700;
-  text-decoration: none;
-  transition: transform 0.2s ease, background 0.2s ease;
+  text-decoration: none !important;
+  transition: transform 0.2s ease,
+              background-color 0.2s ease;
 }
 
-.hero-button:hover {
+a.hero-button:hover,
+a.hero-button:focus {
+  background-color: #E51937 !important;
+  color: #FFFFFF !important;
+  text-decoration: none !important;
   transform: translateY(-3px);
-  background: var(--crimson);
-  color: var(--white) !important;
 }
+
 
 /* Theme areas: no rectangular cards */
 
