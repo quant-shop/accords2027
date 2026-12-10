@@ -12,15 +12,15 @@ website:
     foreground: "#FFFFFF"
     title: "ACCORDS 2027"
     left:
-      - href: index.qmd
+      - href: index
         text: Home
-      - href: about.qmd
+      - href: about
         text: About
-      - href: program.qmd
+      - href: program
         text: Program
-      - href: participate.qmd
+      - href: participate
         text: Participate
-      - href: venue.qmd
+      - href: venue
         text: Venue & Travel
         
     right:
