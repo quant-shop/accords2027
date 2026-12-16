@@ -33,7 +33,7 @@ The final day will provide space to reflect on the meeting's conversations, cons
 
 <iframe
     class="schedule-embed" 
-    src="https://docs.google.com/document/d/1sT4N-6BeX-i6jet0PfveDiGHFxJrrbOrTeuwpgJ8ETg/edit?usp=sharing">
+    src="https://docs.google.com/document/d/e/2PACX-1vQJeqae3be1Lo0Iv8L02PoCO2YaBVYX0W5VyrPv1t56n-fJYl0BZyn6VdxyExBoEfyBnrikIh2vpmgu/pub?embedded=true">
     title="ACCORDS 2027 Meeting Schedule
     loading="lazy"
 </iframe>
