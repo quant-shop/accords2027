@@ -29,3 +29,11 @@ The second day will provide opportunities to examine research systems, instituti
 
 The final day will provide space to reflect on the meeting's conversations, consider opportunities for continued collaboration, and identify directions for future work.
 
+### Detailed Meeting Schedule
+
+<iframe
+    class="schedule-embed" 
+    src="https://docs.google.com/document/d/1sT4N-6BeX-i6jet0PfveDiGHFxJrrbOrTeuwpgJ8ETg/edit?usp=sharing">
+    title="ACCORDS 2027 Meeting Schedule
+    loading="lazy"
+</iframe>
